@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.body {
+    background-color: #F0FDF4;
+}
+
+.navbar {
+    background-color: #1b6e42;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 13px 30px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 30px;
+    background-color: #ECFDF5;
+    flex-wrap: wrap;
+}
+
+.img {
+    width: 250px;
+    max-width: 400px;
+}
+
+.hero-content {
+    max-width: 400px;
+}
+
+.hero-content h1 {
+    font-size: 1.8rem;
+    color: #1b6e42;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+    color:#333;
+}
+
+.hero-content button {
+    background-color: #1b6e42;
+    color: white;
+    padding: 10px 20px;
+    border-radius:5px ;
+    font-size: 1rem;
+}
+
+.hero-content button:hover {
+    background-color: #f8fdfa;
+}
+
+.courses {
+    font-size: 1.6rem;
+    color: #1b6e42;
+    margin-bottom: 30px;
+} 
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:20px;
+}
+
+.card {
+    background-color: #e6f2ef;
+    padding: 20px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.card h3 {
+    font-size: 0.95rem;
+    color: #1b6e42;
+}
+
+.card p {
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.tools {
+    padding: 50px 30px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.tools h2 {
+    font-size: 1.6rem;
+    color: #1b6e42;
+    margin-bottom: 30px;
+} 
+
+.tools-card {
+    background-color: #e6f2ef;
+    padding: 20px;
+    border-radius:10px;
+    width: 280px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.tools-card h3 {
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.footer {
+    background-color: #1b6e42;
+    color: white;
+    padding: 20px 30px;
+    text-align: center;
+}
+
+.footer-content ul {
+    list-style: none;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+.footer-content ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer-content ul li a:hover {
+    text-decoration: underline;
+}
+
+.hero-img img{
+    width: 250px;
+}
+
+.tool-card img {
+    width: 250px;
+}
